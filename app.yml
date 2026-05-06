@@ -1,0 +1,21 @@
+# GitHub App manifest for the @nexvora Copilot Chat extension.
+# Register at: https://github.com/settings/apps/new?manifest=...
+# or via the GitHub App creation API with this manifest as the body.
+
+name: nexvora
+description: >
+  Submit AI tasks to the AgentVerse platform directly from GitHub Copilot Chat.
+  Type @nexvora submit "..." or @nexvora ask "..." to get started.
+url: https://agentverse.io
+
+hook_attributes:
+  url: https://copilot.agentverse.io/agent
+  active: true
+
+default_events: []
+
+default_permissions:
+  copilot_chat_agent: write
+
+# Allow the extension to be installed by any user/org
+public: true
